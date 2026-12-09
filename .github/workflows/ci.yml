@@ -1,0 +1,39 @@
+# CI: runs the publish/mirroring tooling unit tests.
+# The C++ runtime (runtime/src) needs the AMD XRT SDK and Windows NPU
+# toolchain, so native compilation is intentionally out of scope here —
+# see runtime/build.ps1 for the real build.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  publish-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: publish
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run release-mirroring unit tests
+        run: python -m unittest test_mirror_releases -v
+
+  script-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile publish tooling
+        run: python -m compileall -q publish
