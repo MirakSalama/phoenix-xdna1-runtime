@@ -71,3 +71,7 @@ $modelLibrary = Read-Host 'Path to your Bionic models folder'
 This runtime grew out of **Phoenix AI**, a separate application with its own releases. Abhiram Jayasankar’s **Ryzen AI NPU Lab**, including its original LFM2.5 NPU engine, helped start the Phoenix AI project. The runtime builds on llama.cpp’s GGML operations and uses AMD XRT to submit work to the NPU. [Phoenix AI](https://github.com/MirakSalama/Phoenix-AI) · [Ryzen AI NPU Lab](https://github.com/AbhiramJayasankar/ryzenai-npu-lab) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [AMD XRT](https://github.com/Xilinx/XRT)
 
 [Release history](CHANGELOG.md) · [Publishing a verified release](publish/MIRRORING.md) · [Third-party notices](runtime/THIRD_PARTY_NOTICES.md)
+
+## License
+
+The original runtime and tooling code by Karim Salama is available under the [MIT license](LICENSE), except where a file specifies its own license. The Bonsai device program sources use Apache 2.0 with the LLVM exception. GGML, AMD components, and other upstream work retain their respective terms. See the [third-party notices](runtime/THIRD_PARTY_NOTICES.md).
