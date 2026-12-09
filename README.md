@@ -1,5 +1,7 @@
 # Phoenix XDNA 1 Runtime
 
+[![CI on main](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml?query=branch%3Amain)
+
 Run local GGUF language models on a first-generation AMD Ryzen AI NPU in Bionic on Windows. Phoenix 0.5.0 adds native one-bit Bonsai 27B output scoring and optional integrated Radeon placements. The default engine splits supported operations between XDNA 1 and the CPU. Bionic loads the same GGUF from your library.
 
 **Phoenix is most useful for reading long prompts while the Radeon is needed for graphics.** On a Ryzen 5 8645HS, Phoenix 0.4.0 shortened the warm wait for the first visible answer by **47% on LFM3-1.7B** and **35% on Gemma 4 E2B** versus Bionic’s stock CPU engine. [Download the latest stable Windows runtime](https://github.com/MirakSalama/phoenix-xdna1-runtime/releases/latest)
