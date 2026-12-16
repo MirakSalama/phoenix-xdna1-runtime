@@ -1,5 +1,7 @@
 # Phoenix XDNA 1 Runtime
 
+[Browse experiments 001-167](EXPERIMENTS.md) | [XDNA First Gen Is Alive research wiki](https://github.com/MirakSalama/xdna-first-gen-is-alive)
+
 [![CI on main](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml?query=branch%3Amain)
 
 Run local GGUF language models on a first-generation AMD Ryzen AI NPU in Bionic on Windows. Phoenix 0.5.0 adds native one-bit Bonsai 27B output scoring and optional integrated Radeon placements. The default engine splits supported operations between XDNA 1 and the CPU. Bionic loads the same GGUF from your library.
