@@ -1,5 +1,7 @@
 # Phoenix XDNA 1 Runtime
 
+[Personal website](https://miraksalama.github.io/) · [Project page](https://miraksalama.github.io/phoenix-xdna1-runtime/)
+
 [Browse experiments 001-167](EXPERIMENTS.md) | [XDNA First Gen Is Alive research wiki](https://github.com/MirakSalama/xdna-first-gen-is-alive)
 
 [![CI on main](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml?query=branch%3Amain)
