@@ -8,6 +8,12 @@ Finish the usual hardware and Bionic checks, then publish the release to its fin
 
 The manifest checks file integrity. The release owner remains responsible for promoting only verified stable distributions into that directory convention.
 
+## License review for new releases
+
+Before publishing a new version, inspect the generated ZIP and verify that each distributed component retains its applicable license and copyright notice. Include the repository’s [MIT text](../LICENSE) for the original runtime and tooling, in addition to the GGML, MLIR-AIE/LLVM exception, AMD AIE API, XRT, and Ryzen AI NPU Lab notices described in the [runtime notices](../runtime/THIRD_PARTY_NOTICES.md). Adding a notice does not change other components’ licenses.
+
+Stage any missing notice for the new version only. Verify that it is in the public file manifest and that the mirror still reproduces the hashes of previously published releases. Do not repack or overwrite an existing asset to add a notice.
+
 ## Running the mirror
 
 Install Python 3.10 or newer, Git and the GitHub CLI. The account running the mirror needs an existing `gh` login with permission to push the repository and publish Releases. A scheduled run must use the same authenticated Windows account. Keep the private experiments and the publisher checkout in separate directories.
