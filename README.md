@@ -6,6 +6,14 @@
 
 [![CI on main](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml?query=branch%3Amain)
 
+## Phoenix Core 1.0 for Bionic
+
+The [LFM3 adapter](lfm3-int8/) connects Bionic to [Phoenix Core](https://github.com/MirakSalama/phoenix-core) for local text generation on AMD XDNA 1. This source integration is separate from the general GGUF acceleration packs. Existing pack versions and default selections are unchanged.
+
+Phoenix AI and Bionic returned matching answers on both turns of the LFM3 check. [Validation and limits](https://github.com/MirakSalama/phoenix-core/blob/main/Phoenix%20Core/qa/consolidation-1.0/RESULTS.md).
+
+## Project overview
+
 Run local GGUF language models on a first-generation AMD Ryzen AI NPU in Bionic on Windows. Phoenix 0.5.0 adds native one-bit Bonsai 27B output scoring and optional integrated Radeon placements. The default engine splits supported operations between XDNA 1 and the CPU. Bionic loads the same GGUF from your library.
 
 **Phoenix is most useful for reading long prompts while the Radeon is needed for graphics.** On a Ryzen 5 8645HS, Phoenix 0.4.0 shortened the warm wait for the first visible answer by **47% on LFM3-1.7B** and **35% on Gemma 4 E2B** versus Bionic’s stock CPU engine. [Download the latest stable Windows runtime](https://github.com/MirakSalama/phoenix-xdna1-runtime/releases/latest)
