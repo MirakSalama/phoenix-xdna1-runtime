@@ -6,6 +6,15 @@
 
 [![CI on main](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MirakSalama/phoenix-xdna1-runtime/actions/workflows/ci.yml?query=branch%3Amain)
 
+## Ternary Bonsai on AMD XDNA 1
+
+Use the separate [Bonsai development adapter](bonsai/) for these four files. The existing LFM3 pack and hybrid GGUF backend remain separate.
+
+Phoenix Core, Phoenix AI and Bionic returned identical token IDs on one shared prompt per model. Generation ranged from 5.50–5.55 tokens/s for 2B to 0.61 tokens/s for 27B. These are NPU-only text results with 16 compute tiles. This source update requires the matching checkpoints, runtime and compiled NPU programs.
+
+[Validation results](https://github.com/MirakSalama/phoenix-core/blob/main/Phoenix%20Core/qa/bonsai226/RESULTS.md) · [Bonsai experiments](https://github.com/MirakSalama/xdna-first-gen-is-alive#219) · [Replay the recurrent update](https://miraksalama.github.io/silicon-lab/#226)
+
+
 ## Phoenix Core 1.0 for Bionic
 
 The [LFM3 adapter](lfm3-int8/) connects Bionic to [Phoenix Core](https://github.com/MirakSalama/phoenix-core) for local text generation on AMD XDNA 1. This source integration is separate from the general GGUF acceleration packs. Existing pack versions and default selections are unchanged.
