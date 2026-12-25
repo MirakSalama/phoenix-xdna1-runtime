@@ -6,9 +6,11 @@
 
 The direct XRT starter checks 31 signed products. The attention port passed through 16 workers. Neither test establishes chat compatibility. One temporary Bionic desktop check of the local Core candidate passed and the original configuration was restored. No new runtime release or change to defaults.
 
+[Experiments 242–243](https://miraksalama.github.io/silicon-lab/results.html#delivery) · In four matched rounds, a staged worker delivered Qwen text to the Phoenix AI client callback 22.4% sooner than RC12. Full replies finished 6.1% sooner. Qwen scored 5/8 on both builds. This headless test does not verify window rendering or change installed apps.
+
 [Experiments 238–241](https://miraksalama.github.io/silicon-lab/results.html#comparisons) measured faster INT4 streaming, 16-worker attention and two LFM3 projections. Offline dictation under RTX load fell from 1.467 to 0.721 seconds across four synthetic voices. Full-model throughput remains unverified. These tests change no runtime defaults.
 
-[Silicon Lab 227–241](https://miraksalama.github.io/silicon-lab/results.html) · [Windows XRT starter](https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/234/RESULTS.md) · [Development QA](https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/rc12.md) · [Credits and licenses](https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/SOURCES.md)
+[Silicon Lab 227–243](https://miraksalama.github.io/silicon-lab/results.html) · [Windows XRT starter](https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/234/RESULTS.md) · [Development QA](https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/rc12.md) · [Credits and licenses](https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/SOURCES.md)
 
 ## Published runtime
 
